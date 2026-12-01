@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fit Track Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <h1>Fit Track Pro</h1>
+        <p>Track your workouts. Build your progress.</p>
+    </header>
+
+    <main class="container">
+
+        <p class="prototype-note">
+            Interface prototype sample workout data.
+            Saving and deleting are not implemented yet.
+        </p>
+
+        <div class="dashboard">
+
+            <!-- Left column -->
+            <div class="forms-section">
+
+                <!-- F1: Add Workout -->
+                <section class="card">
+                    <h2>Add Workout</h2>
+
+                    <form id="workout-form">
+
+                        <label for="workout-name">Workout Name</label>
+                        <input type="text" id="workout-name"
+                            placeholder="e.g. Leg Day" required>
+
+                        <label for="workout-date">Date</label>
+                        <input type="date" id="workout-date" required>
+
+                        <button type="submit">
+                            + Add Workout
+                        </button>
+
+                        <!-- Workout feedback -->
+                        <p id="workout-success" class="message success"
+                            role="status" hidden>
+                            Workout added successfully!
+                        </p>
+
+                        <p id="workout-error" class="message error"
+                            role="alert" hidden>
+                            Please enter a valid workout name and date.
+                        </p>
+
+                    </form>
+                </section>
+
+                <!-- F2: Add Exercise -->
+                <section class="card">
+                    <h2>Add Exercise</h2>
+
+                    <form id="exercise-form">
+
+                        <label for="workout-select">Workout</label>
+                        <select id="workout-select" required>
+                            <option value="">Select a workout</option>
+                            <option value="w1">Leg Day - Nov 24, 2026</option>
+                            <option value="w2">Push Day - Nov 23, 2026</option>
+                            <option value="w3">Pull Day - Nov 22, 2026</option>
+                        </select>
+
+                        <label for="exercise-name">Exercise Name</label>
+                        <input type="text" id="exercise-name"
+                            placeholder="e.g. Squats" required>
+
+                        <div class="exercise-fields">
+
+                            <div class="field">
+                                <label for="sets">Sets</label>
+                                <input type="number" id="sets"
+                                    min="1" step="1"
+                                    placeholder="3" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="reps">Reps</label>
+                                <input type="number" id="reps"
+                                    min="1" step="1"
+                                    placeholder="12" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="weight">Weight</label>
+                                <input type="number" id="weight"
+                                    min="0" step="any"
+                                    placeholder="20" required>
+                            </div>
+
+                        </div>
+
+                        <label for="weight-unit">Weight Unit</label>
+                        <select id="weight-unit">
+                            <option value="kg">KG</option>
+                            <option value="lb">LB</option>
+                        </select>
+
+                        <button type="submit">
+                            + Add Exercise
+                        </button>
+
+                        <!-- Exercise feedback -->
+                        <p id="exercise-success" class="message success"
+                            role="status" hidden>
+                            Exercise added successfully!
+                        </p>
+
+                        <p id="exercise-error" class="message error"
+                            role="alert" hidden>
+                            Please select a workout and enter valid exercise details.
+                        </p>
+
+                    </form>
+                </section>
+
+            </div>
+
+            <!-- Right column: F3 Workout History -->
+            <section class="card history-section">
+
+                <h2>Workout History</h2>
+                <p class="section-description">
+                    View your previous workouts and exercises.
+                </p>
+
+                <div id="workout-history">
+
+                    <!-- Sample workout 1 -->
+                    <details class="workout-item" open>
+                        <summary>Leg Day - Nov 24, 2026</summary>
+
+                        <div class="workout-content">
+
+                            <div class="exercise-item">
+                                <h3>Squats</h3>
+                                <p>3 sets × 12 reps</p>
+                                <p>Weight: 40 KG</p>
+                            </div>
+
+                            <div class="exercise-item">
+                                <h3>Leg Press</h3>
+                                <p>4 sets × 10 reps</p>
+                                <p>Weight: 60 KG</p>
+                            </div>
+
+                            <!-- F4: Delete Workout -->
+                            <button type="button" class="delete-btn"
+                                data-id="w1">
+                                Delete Workout
+                            </button>
+
+                        </div>
+                    </details>
+
+                    <!-- Sample workout 2 -->
+                    <details class="workout-item">
+                        <summary>Push Day - Nov 23, 2026</summary>
+
+                        <div class="workout-content">
+
+                            <div class="exercise-item">
+                                <h3>Bench Press</h3>
+                                <p>3 sets × 10 reps</p>
+                                <p>Weight: 80 KG</p>
+                            </div>
+
+                            <button type="button" class="delete-btn"
+                                data-id="w2">
+                                Delete Workout
+                            </button>
+
+                        </div>
+                    </details>
+
+                    <!-- Sample workout 3 -->
+                    <details class="workout-item">
+                        <summary>Pull Day - Nov 22, 2026</summary>
+
+                        <div class="workout-content">
+
+                            <div class="exercise-item">
+                                <h3>Lat Pulldown</h3>
+                                <p>3 sets × 12 reps</p>
+                                <p>Weight: 35 KG</p>
+                            </div>
+
+                            <button type="button" class="delete-btn"
+                                data-id="w3">
+                                Delete Workout
+                            </button>
+
+                        </div>
+                    </details>
+
+                </div>
+
+                <!-- Empty state -->
+                <div id="empty-state" class="empty-state" hidden>
+                    <h3>No workouts yet</h3>
+                    <p>Add your first workout to get started.</p>
+                </div>
+
+                <!-- History feedback -->
+                <p id="history-success" class="message success"
+                    role="status" hidden>
+                    Workout deleted successfully!
+                </p>
+
+                <p id="storage-error" class="message error"
+                    role="alert" hidden>
+                    Unable to access saved workout data.
+                </p>
+
+                <!-- Clear All Data -->
+                <button type="button" id="clear-all"
+                    class="clear-btn">
+                    Clear All Data
+                </button>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Fit Track Pro</p>
+        <p>MTM6302 - Web Development III</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

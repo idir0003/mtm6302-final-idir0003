@@ -46,3 +46,14 @@ These answers will help Saida understand my expectations and plan the applicatio
 ## Plan review
 
 I will review her plan and wireframes when they are available and give her feedback.
+
+
+## December 1, 2026 – Milestone 3 Interface Review
+
+I contacted my client, Badr Hannaoui, to share the updated Fit Track Pro interface.
+
+I asked for feedback on the desktop and mobile designs, colour palette and overall layout.
+
+I kept the client's original requirements and added green accents to give the application a more modern fitness appearance.
+
+**Status:** Waiting for client feedback.

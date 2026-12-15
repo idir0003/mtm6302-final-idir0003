@@ -60,9 +60,13 @@ My client Badr liked the design but preferred red instead of the previous accent
 
 ## GitHub Pages Testing
 
-I will test the application again after publishing the final version on GitHub Pages.
+After publishing my final application on GitHub Pages, I tested it again to make sure everything worked online.
 
-**Result:** Pending
+I tested adding workouts and exercises, KG/LB conversion, refreshing the page, deleting workouts, clearing saved data and the mobile layout.
+
+I also checked that the new red design was displayed correctly. Everything worked as expected.
+
+**Result:** Pass
 
 ## Conclusion
 

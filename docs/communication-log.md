@@ -57,3 +57,21 @@ I asked for feedback on the desktop and mobile designs, colour palette and overa
 I kept the client's original requirements and added green accents to give the application a more modern fitness appearance.
 
 **Status:** Waiting for client feedback.
+
+## Client Feedback – Interface Design
+
+Badr replied that he liked the overall design of Fit Track Pro. However, he preferred red instead of green because he thought it would look better with the black background. He also asked me to remove the MTM6302 course information from the footer.
+
+Based on his feedback, I changed the accent colour to red and removed the course information from the footer.
+
+**Status:** Both requested changes completed.
+
+## December 15, 2026 – Final Application
+
+I contacted Badr and sent him the link to the final version of Fit Track Pro. I informed him that I changed the accent colour to red and removed the course information from the footer as requested.
+
+I asked him to test the application and let me know if everything meets his expectations.
+
+Website: https://idir0003.github.io/mtm6302-final-idir0003/
+
+**Client feedback:** Waiting for a response.

@@ -15,12 +15,8 @@
         <p>Track your workouts. Build your progress.</p>
     </header>
 
+    <!-- Main container -->
     <main class="container">
-
-        <p class="prototype-note">
-            Interface prototype sample workout data.
-            Saving and deleting are not implemented yet.
-        </p>
 
         <div class="dashboard">
 
@@ -67,9 +63,6 @@
                         <label for="workout-select">Workout</label>
                         <select id="workout-select" required>
                             <option value="">Select a workout</option>
-                            <option value="w1">Leg Day - Nov 24, 2026</option>
-                            <option value="w2">Push Day - Nov 23, 2026</option>
-                            <option value="w3">Pull Day - Nov 22, 2026</option>
                         </select>
 
                         <label for="exercise-name">Exercise Name</label>
@@ -131,83 +124,16 @@
             <section class="card history-section">
 
                 <h2>Workout History</h2>
+
                 <p class="section-description">
                     View your previous workouts and exercises.
                 </p>
 
-                <div id="workout-history">
-
-                    <!-- Sample workout 1 -->
-                    <details class="workout-item" open>
-                        <summary>Leg Day - Nov 24, 2026</summary>
-
-                        <div class="workout-content">
-
-                            <div class="exercise-item">
-                                <h3>Squats</h3>
-                                <p>3 sets × 12 reps</p>
-                                <p>Weight: 40 KG</p>
-                            </div>
-
-                            <div class="exercise-item">
-                                <h3>Leg Press</h3>
-                                <p>4 sets × 10 reps</p>
-                                <p>Weight: 60 KG</p>
-                            </div>
-
-                            <!-- F4: Delete Workout -->
-                            <button type="button" class="delete-btn"
-                                data-id="w1">
-                                Delete Workout
-                            </button>
-
-                        </div>
-                    </details>
-
-                    <!-- Sample workout 2 -->
-                    <details class="workout-item">
-                        <summary>Push Day - Nov 23, 2026</summary>
-
-                        <div class="workout-content">
-
-                            <div class="exercise-item">
-                                <h3>Bench Press</h3>
-                                <p>3 sets × 10 reps</p>
-                                <p>Weight: 80 KG</p>
-                            </div>
-
-                            <button type="button" class="delete-btn"
-                                data-id="w2">
-                                Delete Workout
-                            </button>
-
-                        </div>
-                    </details>
-
-                    <!-- Sample workout 3 -->
-                    <details class="workout-item">
-                        <summary>Pull Day - Nov 22, 2026</summary>
-
-                        <div class="workout-content">
-
-                            <div class="exercise-item">
-                                <h3>Lat Pulldown</h3>
-                                <p>3 sets × 12 reps</p>
-                                <p>Weight: 35 KG</p>
-                            </div>
-
-                            <button type="button" class="delete-btn"
-                                data-id="w3">
-                                Delete Workout
-                            </button>
-
-                        </div>
-                    </details>
-
-                </div>
+                <!-- Workouts generated dynamically by JavaScript -->
+                <div id="workout-history"></div>
 
                 <!-- Empty state -->
-                <div id="empty-state" class="empty-state" hidden>
+                <div id="empty-state" class="empty-state">
                     <h3>No workouts yet</h3>
                     <p>Add your first workout to get started.</p>
                 </div>
@@ -238,9 +164,9 @@
     <!-- Footer -->
     <footer class="site-footer">
         <p>&copy; 2026 Fit Track Pro</p>
-        <p>MTM6302 - Web Development III</p>
     </footer>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
